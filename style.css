@@ -1,0 +1,85 @@
+html {
+    background-size: cover;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+
+body {
+    background-color: rgb(27, 35, 64);
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.clock {
+    background-color: black;
+    width: 240px;
+    height: 240px;
+    border: 10px solid white;
+    border-radius: 50%;
+    margin: 40px auto;
+    position: relative;
+    padding: 16px;
+    box-shadow: 0 0 0px 2px rgba(36, 36, 36, 0.1),
+        inset 0 0 0 3px #101010,
+        inset 0 0 10px white,
+        0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.clock-face {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform: translateY(-3px);
+}
+
+.hand {
+    width: 35%;
+    height: 4px;
+    background: black;
+    position: absolute;
+    top: 50%;
+    left: 36px;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition: all 0.05s;
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);
+}
+
+.hour-hand {
+    background-color: red;
+}
+
+.min-hand {
+    background-color: cyan;
+}
+
+.sec-hand {
+    background-color: white;
+}
+
+.mid {
+    background-color: white;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: absolute;
+    top: 49%;
+    left: 116px;
+}
+
+input{
+    color: #ffffff;
+    background-color: #101010;
+    border: none;
+    padding: 8px;
+    font-size: 25px;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
